@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunksyh=self.webpackChunksyh||[]).push([[792],{5840:s=>{s.exports=JSON.parse('{"tags":[{"label":"\u6709\u8da3","permalink":"/syh/blog/tags/fun","description":"\u6709\u8da3","count":1}]}')}}]);

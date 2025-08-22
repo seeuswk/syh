@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunksyh=self.webpackChunksyh||[]).push([[903],{1912:s=>{s.exports=JSON.parse('{"blogBasePath":"/syh/blog","blogTitle":"Blog","authorsListPath":"/syh/blog/authors"}')}}]);

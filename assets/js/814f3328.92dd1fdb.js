@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunksyh=self.webpackChunksyh||[]).push([[472],{5513:e=>{e.exports=JSON.parse('{"title":"Recent posts","items":[{"title":"Welcomme","permalink":"/syh/blog/welcomme-blog-post","unlisted":false,"date":"2025-04-03T00:00:00.000Z"}]}')}}]);
